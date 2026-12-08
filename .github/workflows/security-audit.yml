@@ -1,7 +1,9 @@
 name: Security Audit
 
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - cyberivp-patch-1
 
 permissions:
   contents: read
